@@ -15,44 +15,44 @@
 (define-map Entities
   {entity-id: uint}
   {
-    owner principal,
-    name (string-ascii 128),
-    entity-type (string-ascii 64),
-    formed-at uint
+    owner: principal,
+    name: (string-ascii 128),
+    entity-type: (string-ascii 64),
+    formed-at: uint
   }
 )
 
 (define-map PartnershipAgreements
   {agreement-id: uint}
   {
-    entity-a uint,
-    entity-b uint,
-    capital-commitment-a uint,
-    capital-commitment-b uint,
-    profit-split-a uint,
-    profit-split-b uint,
-    created-at uint
+    entity-a: uint,
+    entity-b: uint,
+    capital-commitment-a: uint,
+    capital-commitment-b: uint,
+    profit-split-a: uint,
+    profit-split-b: uint,
+    created-at: uint
   }
 )
 
 (define-map CapitalAllocations
   {allocation-id: uint}
   {
-    agreement-id uint,
-    capital-call uint,
-    contribution-a uint,
-    contribution-b uint,
-    allocation-date uint
+    agreement-id: uint,
+    capital-call: uint,
+    contribution-a: uint,
+    contribution-b: uint,
+    allocation-date: uint
   }
 )
 
 (define-map TaxPlans
   {plan-id: uint}
   {
-    agreement-id uint,
-    depreciation-method (string-ascii 64),
-    loss-allocation (string-ascii 64),
-    compliance-notes (string-ascii 256)
+    agreement-id: uint,
+    depreciation-method: (string-ascii 64),
+    loss-allocation: (string-ascii 64),
+    compliance-notes: (string-ascii 256)
   }
 )
 
