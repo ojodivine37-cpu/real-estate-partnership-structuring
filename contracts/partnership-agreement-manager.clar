@@ -84,7 +84,7 @@
     )
     (asserts! (is-some ea) ERR-NOT-FOUND)
     (asserts! (is-some eb) ERR-NOT-FOUND)
-    (asserts! (= (+ split-a split-b) u100) ERR-INVALID)
+    (asserts! (is-eq (+ split-a split-b) u100) ERR-INVALID)
     (map-set PartnershipAgreements {agreement-id: aid}
       {
         entity-a: entity-a,
@@ -107,7 +107,7 @@
       (agreement (map-get? PartnershipAgreements {agreement-id: agreement-id}))
     )
     (asserts! (is-some agreement) ERR-NOT-FOUND)
-    (asserts! (= (+ contrib-a contrib-b) capital-call) ERR-INVALID)
+    (asserts! (is-eq (+ contrib-a contrib-b) capital-call) ERR-INVALID)
     (map-set CapitalAllocations {allocation-id: alloc-id}
       {
         agreement-id: agreement-id,
